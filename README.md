@@ -1,6 +1,13 @@
 # Example: npm-demo
 
 This is an example of a modern web project built with [Vite](https://vitejs.dev/), demonstrating how to import and use the SDK from the `npm` package `goodcom-web-printer`.
+If you want to import the printer SDK directly instead of using npm, please refer [here](https://github.com/goodcom6/HtmlPrinterDemo).
+
+<p float="left">
+  <img src="images/demoUi.png" width="50%" />
+  <img src="images/Receipt.png" width="25%" />
+</p>
+
 
 ## How to Run
 
@@ -28,12 +35,12 @@ The core logic is in `src/main.js` (or `main.js`):
 
 **1. Import the SDK**
 
-We use the ES module `import` syntax to import the `GcPrinter` instance and `ReceiptBuilder` class from the `goodcom-web-printer` package.
+We use the ES module `import` syntax to import the `GcPrinter` instance class from the `goodcom-web-printer` package.
 
 ```javascript
 import './style.css';
 // Import from the NPM package
-import { GcPrinter, ReceiptBuilder } from 'goodcom-web-printer';
+import { GcPrinter } from 'goodcom-web-printer';
 
 // ... Page DOM structure ...
 document.querySelector('#app').innerHTML = `
