@@ -1,0 +1,15 @@
+{
+  "name": "npm-demo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tailwind:init": "tailwindcss init -p"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2"
+  }
+}
